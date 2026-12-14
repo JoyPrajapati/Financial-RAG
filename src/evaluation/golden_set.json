@@ -1,0 +1,30 @@
+{
+  "questions": [
+    {
+      "id": "ms_revenue",
+      "source": "morgan_stanley 10k1225.pdf",
+      "question": "What were Morgan Stanley's net revenues in 2025?",
+      "evidence": [
+        ["70,645"],
+        ["70.6 billion"]
+      ]
+    },
+    {
+      "id": "ms_net_income",
+      "source": "morgan_stanley 10k1225.pdf",
+      "question": "What was Morgan Stanley's net income applicable to common shareholders?",
+      "evidence": [
+        ["16,249"],
+        ["16.9 billion"]
+      ]
+    },
+    {
+      "id": "ms_eps",
+      "source": "morgan_stanley 10k1225.pdf",
+      "question": "What was the earnings per diluted common share in 2025?",
+      "evidence": [
+        ["10.21"]
+      ]
+    }
+  ]
+}

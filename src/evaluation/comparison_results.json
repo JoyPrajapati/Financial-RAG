@@ -1,0 +1,68 @@
+[
+  {
+    "query": "What is Morgan Stanley's ROE?",
+    "single_query": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "chunks_retrieved": 10
+    },
+    "multi_query": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "chunks_retrieved": 3,
+      "num_variations": 4
+    },
+    "improvement": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "winner": "TIE"
+    }
+  },
+  {
+    "query": "What are Morgan Stanley's main risk factors?",
+    "single_query": {
+      "recall": 0.25,
+      "precision": 0.1,
+      "f1_score": 0.14285714285714288,
+      "chunks_retrieved": 10
+    },
+    "multi_query": {
+      "recall": 0.5,
+      "precision": 0.4,
+      "f1_score": 0.4444444444444445,
+      "chunks_retrieved": 5,
+      "num_variations": 4
+    },
+    "improvement": {
+      "recall": 0.25,
+      "precision": 0.30000000000000004,
+      "f1_score": 0.3015873015873016,
+      "winner": "Multi-Query"
+    }
+  },
+  {
+    "query": "What is Reliance's Jio subscriber base?",
+    "single_query": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "chunks_retrieved": 10
+    },
+    "multi_query": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "chunks_retrieved": 3,
+      "num_variations": 1
+    },
+    "improvement": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "winner": "TIE"
+    }
+  }
+]

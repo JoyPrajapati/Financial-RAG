@@ -1,0 +1,590 @@
+{
+  "meta": {
+    "timestamp": "2026-12-08T18:53:32",
+    "k": 10,
+    "rag_test_set_sha256": "056c42d0a10d82291b517524331a53dd7b35e11f935b4c85fc38ac2997befc30",
+    "questions_total": 3,
+    "questions_scored": 3,
+    "questions_excluded": "",
+    "index_total_chunks": 25829,
+    "index_chunks_per_source": {
+      "morgan_stanley 10k1225.pdf": 8305
+    }
+  },
+  "summary": {
+    "filtered": {
+      "hit@1": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "hit@3": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "hit@5": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "hit@10": {
+        "mean": 0.6666666666666666,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "mrr": {
+        "mean": 0.3888888888888889,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "p@5": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "p@10": {
+        "mean": 0.5,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "ndcg@10": {
+        "mean": 0.45035614155605114,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      }
+    },
+    "unfiltered": {
+      "hit@1": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "hit@3": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "hit@5": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "hit@10": {
+        "mean": 0.6666666666666666,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "mrr": {
+        "mean": 0.3888888888888889,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "p@5": {
+        "mean": 0.3333333333333333,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "p@10": {
+        "mean": 0.5,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "ndcg@10": {
+        "mean": 0.45035614155605114,
+        "ci_low": 0.0,
+        "ci_high": 1.0
+      },
+      "wrong_doc_rate": {
+        "mean": 0.16666666666666666,
+        "ci_low": 0.0,
+        "ci_high": 0.5
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "ms_revenue",
+      "question": "What were Morgan Stanley's net revenues in 2025?",
+      "source": "morgan_stanley 10k1225.pdf",
+      "R": 50,
+      "modes": {
+        "filtered": {
+          "metrics": {
+            "hit@1": 0.0,
+            "hit@3": 0.0,
+            "hit@5": 0.0,
+            "hit@10": 1.0,
+            "mrr": 0.16666666666666666,
+            "p@5": 0.0,
+            "p@10": 0.5,
+            "ndcg@10": 0.3510684246681534
+          },
+          "first_hit_rank": 6,
+          "n_retrieved": 10,
+          "retrieved": [
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            }
+          ]
+        },
+        "unfiltered": {
+          "metrics": {
+            "hit@1": 0.0,
+            "hit@3": 0.0,
+            "hit@5": 0.0,
+            "hit@10": 1.0,
+            "mrr": 0.16666666666666666,
+            "p@5": 0.0,
+            "p@10": 0.5,
+            "ndcg@10": 0.3510684246681534,
+            "wrong_doc_rate": 0.0
+          },
+          "first_hit_rank": 6,
+          "n_retrieved": 10,
+          "retrieved": [
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "of Morgan Stanley and subsidiaries (the Firm ) as of December 31, 2025 and 2024, the related consolidated income statements, comprehensive income statements, ca"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "($ in millions) $9,087 $13,390 $16,861 2023 2024 2025 Earnings per Diluted Common Share $5.18 $7.95 $10.21 2023 2024 2025 2025 Compared with 2024 We reported ne"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ms_net_income",
+      "question": "What was Morgan Stanley's net income applicable to common shareholders?",
+      "source": "morgan_stanley 10k1225.pdf",
+      "R": 25,
+      "modes": {
+        "filtered": {
+          "metrics": {
+            "hit@1": 1.0,
+            "hit@3": 1.0,
+            "hit@5": 1.0,
+            "hit@10": 1.0,
+            "mrr": 1.0,
+            "p@5": 1.0,
+            "p@10": 1.0,
+            "ndcg@10": 1.0
+          },
+          "first_hit_rank": 1,
+          "n_retrieved": 10,
+          "retrieved": [
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            }
+          ]
+        },
+        "unfiltered": {
+          "metrics": {
+            "hit@1": 1.0,
+            "hit@3": 1.0,
+            "hit@5": 1.0,
+            "hit@10": 1.0,
+            "mrr": 1.0,
+            "p@5": 1.0,
+            "p@10": 1.0,
+            "ndcg@10": 1.0,
+            "wrong_doc_rate": 0.0
+          },
+          "first_hit_rank": 1,
+          "n_retrieved": 10,
+          "retrieved": [
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "The Firm reported net revenues of $70.6 billion and net income applicable to Morgan Stanley of $16.9 billion reflecting strong results across our business segme"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": true,
+              "snippet": "21,954 17,596 11,813 Provision for income taxes 4,929 4,067 2,583 Net income $ 17,025 $ 13,529 $ 9,230 Net income applicable to noncontrolling interests 164 139"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ms_eps",
+      "question": "What was the earnings per diluted common share in 2025?",
+      "source": "morgan_stanley 10k1225.pdf",
+      "R": 25,
+      "modes": {
+        "filtered": {
+          "metrics": {
+            "hit@1": 0.0,
+            "hit@3": 0.0,
+            "hit@5": 0.0,
+            "hit@10": 0.0,
+            "mrr": 0.0,
+            "p@5": 0.0,
+            "p@10": 0.0,
+            "ndcg@10": 0.0
+          },
+          "first_hit_rank": null,
+          "n_retrieved": 10,
+          "retrieved": [
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "7.95 5.18 Average common shares outstanding Basic 1,574 1,591 1,628 Diluted 1,592 1,611 1,646 1. 2023 amounts have been adjusted to conform with the current per"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "7.95 5.18 Average common shares outstanding Basic 1,574 1,591 1,628 Diluted 1,592 1,611 1,646 1. 2023 amounts have been adjusted to conform with the current per"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "7.95 5.18 Average common shares outstanding Basic 1,574 1,591 1,628 Diluted 1,592 1,611 1,646 1. 2023 amounts have been adjusted to conform with the current per"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "7.95 5.18 Average common shares outstanding Basic 1,574 1,591 1,628 Diluted 1,592 1,611 1,646 1. 2023 amounts have been adjusted to conform with the current per"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "7.95 5.18 Average common shares outstanding Basic 1,574 1,591 1,628 Diluted 1,592 1,611 1,646 1. 2023 amounts have been adjusted to conform with the current per"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            }
+          ]
+        },
+        "unfiltered": {
+          "metrics": {
+            "hit@1": 0.0,
+            "hit@3": 0.0,
+            "hit@5": 0.0,
+            "hit@10": 0.0,
+            "mrr": 0.0,
+            "p@5": 0.0,
+            "p@10": 0.0,
+            "ndcg@10": 0.0,
+            "wrong_doc_rate": 0.5
+          },
+          "first_hit_rank": null,
+          "n_retrieved": 10,
+          "retrieved": [
+            {
+              "source": "goldmann sachss 2025-10-k.pdf",
+              "section": "item_7a",
+              "relevant": false,
+              "snippet": "acquisitions. Executive Overview We generated net earnings of $17.18 billion for 2025, compared with $14.28 billion for 2024. Diluted earnings per common share "
+            },
+            {
+              "source": "goldmann sachss 2025-10-k.pdf",
+              "section": "item_7a",
+              "relevant": false,
+              "snippet": "acquisitions. Executive Overview We generated net earnings of $17.18 billion for 2025, compared with $14.28 billion for 2024. Diluted earnings per common share "
+            },
+            {
+              "source": "goldmann sachss 2025-10-k.pdf",
+              "section": "item_7a",
+              "relevant": false,
+              "snippet": "acquisitions. Executive Overview We generated net earnings of $17.18 billion for 2025, compared with $14.28 billion for 2024. Diluted earnings per common share "
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "morgan_stanley 10k1225.pdf",
+              "section": "business",
+              "relevant": false,
+              "snippet": "Announcement date January 15, 2026 Amount per share $1.00 Date paid February 13, 2026 Shareholders of record as of January 30, 2026 For additional information o"
+            },
+            {
+              "source": "goldmann sachss 2025-10-k.pdf",
+              "section": "item_7a",
+              "relevant": false,
+              "snippet": "Average common equity $ 24,666 $ 24,983 $ 28,635 Return on average common equity 12.5% 14.6% 4.5% In the table above, Management and other fees included fees fr"
+            },
+            {
+              "source": "goldmann sachss 2025-10-k.pdf",
+              "section": "item_7a",
+              "relevant": false,
+              "snippet": "Average common equity $ 24,666 $ 24,983 $ 28,635 Return on average common equity 12.5% 14.6% 4.5% In the table above, Management and other fees included fees fr"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
