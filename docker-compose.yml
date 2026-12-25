@@ -14,6 +14,11 @@ services:
       - .env
     environment:
       - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MLFLOW_HTTP_REQUEST_TIMEOUT=5
+      - MLFLOW_HTTP_REQUEST_MAX_RETRIES=1
+    depends_on:
+      - mlflow
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
@@ -43,5 +48,5 @@ services:
       - ./mlruns:/app/mlruns
     environment:
       - MLFLOW_ALLOW_FILE_STORE=true
-    command: mlflow server --host 0.0.0.0 --backend-store-uri /app/mlruns --default-artifact-root /app/mlruns
+    command: mlflow server --host 0.0.0.0 --port 5000 --backend-store-uri sqlite:////app/mlruns/mlflow.db --default-artifact-root /app/mlruns --allowed-hosts '*' --workers 1
     restart: unless-stopped
